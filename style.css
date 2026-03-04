@@ -1,0 +1,14 @@
+*{
+    background-color: burlywood;
+}
+h1{
+    border: double,black,20px;
+}
+#numberDisplay{
+    border: dashed,brown,10px;
+    border-radius: 50px;
+    text-align: center;
+}
+#resetBtn{
+    display: none;
+}
